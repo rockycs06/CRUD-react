@@ -1,0 +1,38 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Nityashree c s",
+      "email": "nityashree@example.com",
+      "city": "turvekere",
+      "department": "HR"
+    },
+    {
+      "id": "2",
+      "name": "bhuvan",
+      "email": "bhuvan@example.com",
+      "city": "bangalore",
+      "department": "Marketing"
+    },
+    {
+      "id": "3",
+      "name": "Bhargav ",
+      "email": "emily@example.com",
+      "city": "delhi",
+      "department": "Sales"
+    },
+    {
+      "id": "8D8Ou2MQ6Z8",
+      "name": "bhuvan ",
+      "email": "bhuvi@gmail.com",
+      "city": "manglore"
+    },
+    {
+      "name": "Anu",
+      "email": "an@gmail.com",
+      "city": "pondicherry",
+      "id": "Dx5fV-9mevI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
